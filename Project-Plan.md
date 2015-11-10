@@ -10,9 +10,14 @@
 - Manual transfers on
 
 #### AWS Asset Storage
+
 #### Image processing
+
 ####  Test Driven Development
 Many courses teach TDD, but few platforms easily make it simple to exercise out of the box.
+- Jasmine
+- Velocity
+
 #### Shopping cart
 - Orders without landlord confirmation
 
