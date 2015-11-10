@@ -25,7 +25,7 @@ Many courses teach TDD, but few platforms easily make it simple to exercise out 
 #### Shopping cart
 - Orders without landlord confirmation
 - Can only checkout one item at a time
-- 
+
 #### API access
 - Should be in phase 1 or it become a pain to back track
 - CRUD stations, items.
@@ -38,6 +38,7 @@ Many courses teach TDD, but few platforms easily make it simple to exercise out 
 
 #### Shopping cart
 - Landlord confirmation
+- Inventory management. Counts number of remaining items in time frame.
 
 #### Notifications
 - Email
@@ -69,3 +70,5 @@ Many courses teach TDD, but few platforms easily make it simple to exercise out 
 #### Mobile notifications
 #### Security
 - Two factor authentication
+#### Marketplace
+- Handle both timebound/leased items (short term space) and permanent/purchased items (products)
