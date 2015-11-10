@@ -29,7 +29,7 @@ Many courses teach TDD, but few platforms easily make it simple to exercise out 
 #### API access
 - Should be in phase 1 or it become a pain to back track
 - CRUD stations, items.
-- [DDP v REST](http://www.meteorpedia.com/read/REST_API#!)
+
 
 ### Phase 2 (Nov 27 - Dec 10)
 #### Marketplace
