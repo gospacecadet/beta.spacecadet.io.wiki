@@ -1,5 +1,5 @@
 ## Timeline
-### Phase 1
+### Phase 1 (Nov 9 - Nov 26)
 #### Marketplace of Stations
 - Accounts UI (landlord or tenant)
 - Assume user must be logged in
@@ -24,10 +24,17 @@ Many courses teach TDD, but few platforms easily make it simple to exercise out 
 
 #### Shopping cart
 - Orders without landlord confirmation
+- Can only checkout one item at a time
+- 
+#### API access
+- Should be in phase 1 or it become a pain to back track
+- CRUD stations, items.
+- [DDP v REST](http://www.meteorpedia.com/read/REST_API#!)
 
-### Phase 2
+### Phase 2 
 #### Marketplace
 - Orders can be made when logged out
+- Profile page
 
 #### Shopping cart
 - Landlord confirmation
@@ -56,8 +63,6 @@ Many courses teach TDD, but few platforms easily make it simple to exercise out 
 - integration with camera phone
 
 #### Categories/tags
-
-#### API access
 
 ### Wishlist
 #### Payments
