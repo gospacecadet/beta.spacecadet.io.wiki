@@ -12,6 +12,8 @@
 #### AWS Asset Storage
 
 #### Image processing
+- Crop to predefined aspect ratio
+- Compress a version for common use
 
 ####  Test Driven Development
 Many courses teach TDD, but few platforms easily make it simple to exercise out of the box.
@@ -28,13 +30,19 @@ Many courses teach TDD, but few platforms easily make it simple to exercise out 
 #### Shopping cart
 - Landlord confirmation
 
-#### Messaging
+#### Reports
 
-### Phase 3
+#### Messaging
+- Tenants can message any landlord
+- Landlords can only respond to existing vonversations
+
+#### Mobile versions
+- iOS + Android through cordova
+- No native functionality (cameras, etc)
+
+### Phase 3 (Launc)
 #### Onboarding
 - Add admin & onboarder roles
-#### Payments
-- Move to 
 
-### Launch
 ### Wishlist
+#### Payments
