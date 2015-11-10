@@ -22,7 +22,6 @@ Many courses teach TDD, but few platforms easily make it simple to exercise out 
 
 #### Shopping cart
 - Landlord confirmation
-- 
 
 #### Messaging
 
