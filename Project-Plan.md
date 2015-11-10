@@ -3,6 +3,7 @@
 #### Marketplace of Stations
 - Accounts UI (landlord or tenant)
 - Assume user must be logged in
+- Permissions
 
 #### Stripe Payments
 - Verify Accounts
@@ -19,6 +20,7 @@
 Many courses teach TDD, but few platforms easily make it simple to exercise out of the box.
 - Jasmine
 - Velocity
+- CircleCI
 
 #### Shopping cart
 - Orders without landlord confirmation
@@ -30,19 +32,35 @@ Many courses teach TDD, but few platforms easily make it simple to exercise out 
 #### Shopping cart
 - Landlord confirmation
 
+#### Notifications
+- Email
+
 #### Reports
+- Trailing 30 days, month, year (gross & net sales)
 
 #### Messaging
 - Tenants can message any landlord
-- Landlords can only respond to existing vonversations
+- Landlords can only respond to existing conversations
+
+#### Search
 
 #### Mobile versions
 - iOS + Android through cordova
 - No native functionality (cameras, etc)
 
-### Phase 3 (Launc)
+### Phase 3 (Launch)
 #### Onboarding
 - Add admin & onboarder roles
 
+#### Mobile
+- integration with camera phone
+
+#### Categories/tags
+
+#### API access
+
 ### Wishlist
 #### Payments
+#### Mobile notifications
+#### Security
+- Two factor authentication
