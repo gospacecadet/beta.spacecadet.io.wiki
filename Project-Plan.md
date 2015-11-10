@@ -1,5 +1,5 @@
 ## Timeline
-### Phase 1 (Nov 9 - Nov 26)
+### Phase 1 (Nov 12 - Nov 26)
 #### Marketplace of Stations
 - Accounts UI (landlord or tenant)
 - Assume user must be logged in
@@ -31,12 +31,12 @@ Many courses teach TDD, but few platforms easily make it simple to exercise out 
 - CRUD stations, items.
 - [DDP v REST](http://www.meteorpedia.com/read/REST_API#!)
 
-### Phase 2 
+### Phase 2 (Nov 27 - Dec 10)
 #### Marketplace
 - Orders can be made when logged out
 - Profile page
 
-#### Shopping cart
+#### Shopping cart 
 - Landlord confirmation
 - Inventory management. Counts number of remaining items in time frame.
 
@@ -56,7 +56,7 @@ Many courses teach TDD, but few platforms easily make it simple to exercise out 
 - iOS + Android through cordova
 - No native functionality (cameras, etc)
 
-### Phase 3 (Launch)
+### Phase 3 (Dec 24/31)
 #### Onboarding
 - Add admin & onboarder roles
 
