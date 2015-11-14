@@ -49,6 +49,7 @@ Many courses teach TDD, but few platforms easily make it simple to exercise out 
 #### Messaging
 - Tenants can message any landlord
 - Landlords can only respond to existing conversations
+- Attach a document
 
 #### Search
 
